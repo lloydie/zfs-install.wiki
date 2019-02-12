@@ -3,6 +3,8 @@
 This project was originally forked from [ghfields/rpooler](https://github.com/ghfields/rpooler). thanks garrett.
 
 # Status
+CURRENTLY BROKEN, PLEASE DONT USE !
+
 - unstable. please only run with --debug flag and in virtual machine.
 
 
