@@ -1,22 +1,13 @@
-# Welcome to the zfs-install
-
-This project was originally forked from [ghfields/rpooler](https://github.com/ghfields/rpooler). thanks garrett.
-_but to be honest in its current state it doesn't not represent basically anything in original script ;(._
-
-While many people have scripted the various wiki's documenting the process to get ZOL, each of these solutions generally offer a single distribution install. Alot have various scripts for various distributions. This project's goal is to combine all the distributions into a single script.
-
-In particular the zpool setup is something i'm going to spend alot of time on. With full vdev support.
+# Caveats
+**NOT** production quality.
+_**UNSTABLE, only developers looking to assist with debugging should test !**_
+**DONT USE ON DISKS WITH DATA YOU HAVEN'T BACKED UP**
 
 # Status
-- **NOT** production quality.
-_**- unstable, only developers looking to assist with debugging should test !**_
 - im having issues with grub/uefi/bios. If anyone can shed debug, that would be awesome !
 - initial vagrant ubuntu/bionic64 builds.
-
-
 - user input may be required, fully automatic build needs further testing.
 - please run in virtual machine or test machine.  
-***DONT USE ON DISKS WITH DATA YOU HAVEN'T BACKED UP**
 
 # Install
 - run zfs-install.sh on machine.
