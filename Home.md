@@ -9,7 +9,8 @@ In particular the zpool setup is something i'm going to spend alot of time on. W
 
 # Status
 - **NOT** production quality.
-- 
+_**- unstable, only developers looking to assist with debugging should test !**_
+- im having issues with grub/uefi/bios. If anyone can shed debug, that would be awesome !
 - initial vagrant ubuntu/bionic64 builds.
 
 
