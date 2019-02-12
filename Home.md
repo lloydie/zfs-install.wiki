@@ -1,7 +1,7 @@
 # Caveats
-**NOT** production quality.
-**UNSTABLE, only developers looking to assist with debugging should test !**
-**DONT USE ON DISKS WITH DATA YOU HAVEN'T BACKED UP**
+* **NOT** production quality.
+* **UNSTABLE, only developers looking to assist with debugging should test !**
+* **DONT USE ON DISKS WITH DATA YOU HAVEN'T BACKED UP**
 
 # Status
 - im having issues with grub/uefi/bios. If anyone can shed debug, that would be awesome !
