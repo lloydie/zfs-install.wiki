@@ -4,7 +4,7 @@
 * **DONT USE ON DISKS WITH DATA YOU HAVEN'T BACKED UP**
 
 # Status
-- im having issues with grub/uefi/bios. If anyone can shed debug, that would be awesome !
+- im having issues with grub/uefi/bios. If anyone can debug, that would be awesome !
 - initial vagrant ubuntu/bionic64 builds.
 - user input may be required, fully automatic build needs further testing.
 - please run in virtual machine or test machine.  
