@@ -2,17 +2,20 @@
 
 This project was originally forked from [ghfields/rpooler](https://github.com/ghfields/rpooler).
 
-zfs-install.sh == rpooler.sh "upstream".
+# STATUS
+- unstable. please only run with --debug flag and in virtual machine.
 
-# Todo
+
+# TODO
 - initial portability refactor, waiting code review.
-- stabilize ubuntu-ubiquity installer
-- setup packer/vagrant
-- setup travis
+- beta ubuntu/bionic64
+- Vagrantfile
+- Travis
+- Packer
 - beta release.
 
 # Packer↴
-- I'm new to packer but this tool is awesome. Just going through docs etc.↴
+- I'm new to packer but this tool is awesome. Just going through docs etc.
 - Consideration of the potential of this tools capabilities in releation to this·↴
   project needs further investigation. It provides all the hooks necessary and is↴
   well hashicorps well respected code quality etc. Any and possible all "scripted"↴
