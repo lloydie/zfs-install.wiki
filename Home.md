@@ -1,9 +1,11 @@
 # Caveats
 * **NOT** production quality.
-* **UNSTABLE, only developers looking to assist with debugging should test !**
+* **BROKEN, only developers looking to assist with debugging should test !**
 * **DONT USE ON DISKS WITH DATA YOU HAVEN'T BACKED UP**
 
 # Status
+- setting up testing environment. "proving a little challenging :)"
+- apt cache server
 - im having issues with grub/uefi/bios. If anyone can debug, that would be awesome !
 - initial vagrant ubuntu/bionic64 builds.
 - user input may be required, fully automatic build needs further testing.
