@@ -5,13 +5,13 @@
 
 # Status
 - setting up testing environment. "proving a little challenging :)"
-- apt cache server
-- im having issues with grub/uefi/bios. If anyone can debug, that would be awesome !
-- initial vagrant ubuntu/bionic64 builds.
-- user input may be required, fully automatic build needs further testing.
-- please run in virtual machine or test machine.  
+  - apt cache setup in vagrant machine to act as "cache server"
+  - apt cache is provisioned in one script.
+  - from their the zfs-install script can run as normal. "Failing, but that is the goal"
+  - this makes each test-cycle much faster using the cache and doesn't change the script in any way that it won't run          "standalone"
 
 # Install
+**- please run in virtual machine or test machine. **
 - run zfs-install.sh on machine.
 or
 - zfs-install/test/ubuntu/bionic64/vagrant up
